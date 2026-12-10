@@ -1,4 +1,4 @@
-package com.example.spacesreservation.ui.screen.space
+package com.example.spacesreservation.ui.screen.spaces
 
 import androidx.lifecycle.ViewModel
 import com.example.spacesreservation.data.Space
@@ -15,8 +15,7 @@ data class SpacesUiState(
 )
 
 class SpacesViewModel(
-    private val spaceRepository: SpaceRepository = SpaceRepository
-) : ViewModel() {
+    private val spaceRepository: SpaceRepository = SpaceRepository) : ViewModel() {
 
     private val _uiState = MutableStateFlow(SpacesUiState())
     val uiState: StateFlow<SpacesUiState> = _uiState.asStateFlow()
